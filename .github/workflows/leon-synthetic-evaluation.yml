@@ -1,0 +1,27 @@
+name: Leon synthetic evaluation
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'evaluation/leon/**'
+      - '.github/workflows/leon-synthetic-evaluation.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    defaults:
+      run:
+        working-directory: evaluation/leon
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validate synthetic cases
+        run: python3 tools/lab.py validate
+      - name: Test evaluation tool
+        run: python3 -m unittest discover -s tests -v
+      - name: Verify unscored report
+        run: python3 tools/lab.py report data/example-evaluation.json
