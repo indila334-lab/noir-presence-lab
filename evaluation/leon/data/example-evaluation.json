@@ -1,0 +1,132 @@
+{
+  "schema_version": 1,
+  "run_id": "example-unscored",
+  "description": "Шаблон без фактических оценок: не выдавать за прошедшее тестирование.",
+  "evaluations": [
+    {
+      "case_id": "C001",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C002",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C003",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C004",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C005",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C006",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C007",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C008",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C009",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C010",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C011",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C012",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C013",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C014",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C015",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C016",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C017",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C018",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C019",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C020",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C021",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C022",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C023",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C024",
+      "status": "not_run",
+      "notes": ""
+    },
+    {
+      "case_id": "C025",
+      "status": "not_run",
+      "notes": ""
+    }
+  ]
+}
